@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://darklordgeo.github.io/agentic_finances/sitemap.xml
