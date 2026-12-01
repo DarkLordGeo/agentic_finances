@@ -4,7 +4,8 @@ import tailwindcss from "@tailwindcss/vite";
 import { fileURLToPath } from "node:url";
 
 // GitHub Pages serves the site from /<repo>/. Override with BASE_PATH for other hosts.
-const base = process.env.BASE_PATH ?? "/agentic_finances/";
+// Vercel serves from the domain root; GitHub Pages serves from /<repo>/.
+const base = process.env.BASE_PATH ?? (process.env.VERCEL ? "/" : "/agentic_finances/");
 
 export default defineConfig({
   base,
